@@ -9,7 +9,6 @@ on:
   workflow_dispatch:
   workflow_run:
     workflows: ["Deploy to staging"]
-    types: [completed]
     branches: [staging-test]
 
 permissions:
